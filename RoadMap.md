@@ -1,4 +1,3 @@
-# RoadMap
 
 ### Extensibility and Modularity
 
